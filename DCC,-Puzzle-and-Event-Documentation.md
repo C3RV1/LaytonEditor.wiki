@@ -320,8 +320,6 @@ Example:
 evdat: [
     map_top_id: 0
     map_btm_id: 1
-    characters: [
-    ]
     char0: [
         char: 1
         pos: 0
@@ -440,8 +438,6 @@ cabaret.")
 evdat: [
     map_top_id: 31
     map_btm_id: 59
-    characters: [
-    ]
     char0: [
         char: 26
         pos: 0
@@ -492,13 +488,10 @@ evdat: [
     ]
 ]
 evs: [
-    dial(100, evdat.char0.char, "b1 normal", "NONE", 2, "
-Hey miss, is everything all right?")
-    dial(200, evdat.char1.char, "b1 normal", "NONE", 2, "
-I have a favor to ask...@p\n
-I know you have a good\n
-relationship with Anton.@p@c
-Could you give this to him?")
+    bg_music(4, 1.0, 0)
+    dial(100, 26, "b1 normal", "NONE", 2, "Hey miss, is everything all right?")
+    dial(200, 32, "b1 normal", "NONE", 2, "I have a favor to ask...@p I know\n
+you are good friends with Anton.@p@cCould you give this to him?")
     fade(false, 0, null)
     chr_hide(0)
     chr_hide(1)
@@ -511,16 +504,14 @@ Could you give this to him?")
     bg_load("map/main59.arc", 0)
     bg_opacity(0, 0, 0, 120)
     fade(true, 0, null)
-    dial(300, evdat.char0.char, "b2 normal", "NONE", 2, "
-Miss, may I ask what is this?")
-    dial(400, evdat.char1.char, "b2 normal", "NONE", 2, "
-It's... a present.@p&setani 32 b1_normal& Could you\n
+    dial(300, 26, "NONE", "NONE", 2, "Miss, may I ask what is this?")
+    dial(400, 32, "b2 normal", "NONE", 2, "It's... a present.@p&setani 32 b1_normal& Could you\n
 make sure that Anton gets his\n
 hands on this?")
-    dial(500, evdat.char0.char, "b1 normal2", "NONE", 2, "
-Don't worry miss.")
-    dial(600, evdat.char1.char, "NONE", "NONE", 2, "
-Th... Thanks.")
+    dial(500, 26, "b1 normal2", "NONE", 2, "Don't worry miss.")
+    dial(600, 32, "NONE", "NONE", 2, "Th... Thanks.")
+    set_mode("drama event")
+    set_event(10015)
 ]
 ```
 
