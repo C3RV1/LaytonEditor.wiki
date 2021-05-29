@@ -529,6 +529,10 @@ You can add commands in dialogues to perform the following effect:
 
 Certain commands will be usually used in succession. For example, `@p@c` is used to wait for a tap before clearing the dialogue box.
 
+## Note on Character Animations
+
+The name of the animations can be found using the sprite editing window. The animations preceeded with "\*" are for when the character is talking, and so cannot be used on events.
+
 ## Event Characters Appendix
 
 The IDs for the characters are:
@@ -626,11 +630,7 @@ Slots on the right: 1 (never used), 2, 5, 6
 
 Slots with offset: 4, 5, 1 (double offset)
 
-## Note on Character Animations
-
-The name of the animations can be found using the sprite editing window. The animations preceeded with "\*" are for when the character is talking, and so cannot be used on events.
-
-## BG Music IDs
+## BG Music IDs Appendix
 
 * 4: In London
 * 6: The Molentary Express
