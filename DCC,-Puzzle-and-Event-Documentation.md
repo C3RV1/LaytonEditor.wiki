@@ -629,3 +629,21 @@ Slots with offset: 4, 5, 1 (double offset)
 ## Note on Character Animations
 
 The name of the animations can be found using the sprite editing window. The animations preceeded with "\*" are for when the character is talking, and so cannot be used on events.
+
+## BG Music IDs
+
+* 4: In London
+* 6: The Molentary Express
+* 7: The Town's Past
+* 9: The Village of Dropstone
+* 11: An Uneasy Atmosphere
+* 12: Folsense
+* 14: The Dark Forest
+* 15: Into the Depths of the Dark
+* 18: The Somber Castle
+* 23: Suspense
+* 24: Iris
+* 25: Unspoken Feelings
+* 27: The Great Don Paolo
+* 35: Puzzles
+* 36: Time for a Break
