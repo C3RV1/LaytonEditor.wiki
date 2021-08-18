@@ -110,6 +110,10 @@ This group holds the commands for the event gds script. If the command is not re
 | sfx_sad | sfx_id: int | Play the sad sound effect with the specified id.
 | bg_music | music_id: int, volume: float, unk0: int | Play the specified music at the specified volume (between 0.0 and 1.0). Unk0 can be left at 0. The path for the music will be `data_lt2/sound/BG_<id>.SWD`.
 | bg_shake | | Shake the bottom background
+| sfx_sed | sfx_id: int | Play the sed sound effect with the specified id. Currently not playable by the previewer.
+| bgm_fade_out | unk0: float, fade_ms: int | Fade the bg music out in fade_ms. (needs testing)
+| bgm_fade_in | unk0: float, fade_ms: int | Fade the bg music in in fade_ms. (needs testing)
+| dialogue_sfx | sad_sfx_id: int, unk0: float, unk1: float, unk3: int | Plays the specified sad sfx when a @s dialogue event is triggered.
 
 Tip: the previewer can help you test dialogues, bg music and sound effects, although it's not 100% accurate.
 
@@ -239,7 +243,7 @@ You can add commands in dialogues to perform the following effect:
 | @p | Pause until the screen is touched.
 | @c | Clear dialogue box.
 | &setani char_id anim& | Sets the animation for the character with the specified id to the specified animation. The name of the animation must have underscores (_) instead of spaces: `b1 normal` -> `b1_normal`.
-| @s | Unknown
+| @s | Play the dialogue sfx set by dialogue_sfx.
 
 Certain commands will be usually used in succession. For example, `@p@c` is used to wait for a tap before clearing the dialogue box.
 
