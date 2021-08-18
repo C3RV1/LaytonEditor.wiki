@@ -398,7 +398,7 @@ This group holds the commands for the event gds script. If the command is not re
 | bg_music | music_id: int, volume: float, unk0: int | Play the specified music at the specified volume (between 0.0 and 1.0). Unk0 can be left at 0. The path for the music will be `data_lt2/sound/BG_<id>.SWD`.
 | bg_shake | | Shake the bottom background
 
-Tip: the previewer can help you test dialogues, although it's not 100% accurate. Also, sequenced and synthesized music, like BG music. Only SAD sound effects can be played.
+Tip: the previewer can help you test dialogues, bg music and sound effects, although it's not 100% accurate.
 
 Example:
 ```
