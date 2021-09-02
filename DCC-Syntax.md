@@ -54,7 +54,7 @@ script: [
 
 Named variables can be referenced in function calls and they will take the same value as the declaration. This can be used to avoid having to change all values throughout the code.
 
-Note: when compiling this references will be lost.
+Note: when compiling these references will be lost.
 
 Example:
 ```
