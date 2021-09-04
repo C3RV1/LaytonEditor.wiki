@@ -98,6 +98,7 @@ This group holds the commands for the event gds script. If the command is not re
 | set_movie | movie_id: int | Sets the movie id which will play in the next movie mode.
 | set_event | event_id: int | Sets the event id which will play in the next event mode.
 | set_puzzle | puzzle_id: int | Sets the puzzle id which will play in the next puzzle mode.
+| set_room | room_id: int | Sets the room id which will play in the next room mode.
 | chr_show | char_index: int | Shown the character in the specified index.
 | chr_hide | char_index: int | Hides the character in the specified index.
 | chr_visibility | char_index: int, show: bool | Shows or hides the character in the specified index.
