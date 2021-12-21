@@ -1,4 +1,4 @@
-DCC is a language created to store gds scripts in a human-readable way. The name means from `Data and Code Container` due to its ability to hold both data and code together.
+DCC is a language created to store gds scripts in a human-readable way. The name means `Data and Code Container` due to its ability to hold both data and code together.
 
 DCC data can be of the following types:
 * string (delimited by quotes)
