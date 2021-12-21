@@ -23,7 +23,7 @@ Each character has the following named data:
 | :- | :-: | -:
 | char | int | The id of the character
 | pos | int | The slot it occupies when the event starts
-| shown | bool | Wether the character is shown when the event starts
+| shown | bool | Whether the character is shown when the event starts
 | anim | int | The index of the animation when the event starts
 
 Note: There have to be 8 characters, from 0 to 7.
