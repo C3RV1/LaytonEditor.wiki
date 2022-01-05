@@ -120,6 +120,57 @@ pzs: [
 ]
 ```
 
+### Puzzle Type: Tile Rotate 2
+
+Notes:
+* Slots are numbered in the order they are created, starting at 0.
+* Tiles are numbered in the order they are created, starting at 0.
+* The order of commands might matter so sticking to the defined order should always work.
+
+| Command | Parameters | Description
+| :- | :-: | -:
+| start_positions_maybe | | Always the first command in the puzzle.
+| create_slot | x: int, y: int | Creates a slot with the top corner at x, y.
+| set_tile_image | name: str | Sets the image for the tiles. Corresponds to `data_lt2/ani/nazo/tile/<name>`. Should end in `.spr`.
+| create_tile | unk0: int (0), unk1: int, unk2: int (unk1), anim0: str, anim1: str (anim0), anim2: str (anim0), slot: int | Create a tile with animation `<anim>` at slot `<slot>`.
+| set_tile_size | x_maybe: int (0), y_maybe: int (0), w: int, h: int | Set the size for the tile.
+| set_tile_solution | tile: int, solution_slot: int | Sets the solution slot for tile `<tile>`.
+
+Example:
+```
+pzs: [
+    start_positions_maybe()
+    create_slot(80, 32)
+    create_slot(48, 64)
+    create_slot(80, 64)
+    create_slot(112, 64)
+    create_slot(80, 96)
+    create_slot(12, 153)
+    create_slot(46, 153)
+    create_slot(80, 153)
+    create_slot(114, 153)
+    create_slot(148, 153)
+    set_tile_image("q1_tile.spr")
+    create_tile(0, 15, 15, "0", "0", "0", 7)
+    set_tile_size(0, 0, 32, 32)
+    create_tile(0, 15, 15, "1", "1", "1", 5)
+    set_tile_size(0, 0, 32, 32)
+    create_tile(0, 15, 15, "2", "2", "2", 9)
+    set_tile_size(0, 0, 32, 32)
+    create_tile(0, 15, 15, "3", "3", "3", 8)
+    set_tile_size(0, 0, 32, 32)
+    create_tile(0, 15, 15, "4", "4", "4", 6)
+    set_tile_size(0, 0, 32, 32)
+    create_tile(0, 15, 15, "5", "5", "5", 2)
+    set_tile_size(0, 0, 32, 32)
+    set_tile_solution(0, 0)
+    set_tile_solution(1, 1)
+    set_tile_solution(2, 2)
+    set_tile_solution(3, 3)
+    set_tile_solution(4, 4)
+]
+```
+
 ## Complete Puzzle Example
 
 ```
@@ -174,7 +225,7 @@ pzs: [
 ## Puzzle Types Appendix
 
 The possible puzzle types are:
-* Multiple Choice: 0
+* Multiple Choice: 2
 * Mark Answer: 3
 * Circle Answer: 5
 * Draw Line Plaza: 6 (?)
