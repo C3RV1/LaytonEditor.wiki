@@ -3,6 +3,11 @@
 * [Getting Started](https://github.com/thatrandomstranger/LaytonEditor/wiki/Getting-Started)
 * [DCC Format](https://github.com/thatrandomstranger/LaytonEditor/wiki/DCC-Syntax)
 
+# Sprites
+
+* [Opening a Sprite on the editor](https://github.com/thatrandomstranger/LaytonEditor/wiki/Sprites#opening-a-sprite-on-the-editor)
+* [Sprite Editor](https://github.com/thatrandomstranger/LaytonEditor/wiki/Sprites#sprite-editor)
+
 # Events
 
 * [Editing Events (DCC)](https://github.com/thatrandomstranger/LaytonEditor/wiki/Editing-Events-(DCC))
