@@ -16,3 +16,19 @@ Example opening a music file:
 
 ![sound](https://user-images.githubusercontent.com/29832564/170526985-b346266a-e811-49c3-92a4-1fe1728acfc0.png)
 
+## List of folders and their uses
+* `data_lt2/ani`: Contains animated sprites.
+* `data_lt2/bg`: Contains background images.
+* `data_lt2/chara`: Unknown for now.
+* `data_lt2/decuma`: Handwriting recognition, shouldn't be modified.
+* `data_lt2/event`: Contains all the events inside archives.
+* `data_lt2/event/<lang>`: Contains the text for the dialogues. Shouldn't be modified directly as the event editor automatically modifies it.
+* `data_lt2/font`: Contains the fonts used in the game.
+* `data_lt2/movie`: Contains the movie files.
+* `data_lt2/nazo/<lang>`: Contains the information used on puzzles.
+* `data_lt2/place`: Contains the rooms in game.
+* `data_lt2/rc`: Unknown for now.
+* `data_lt2/script`: Diverse scripts. Usually don't need to be modified.
+* `data_lt2/sound`: Contains all sequenced music, sound effects, samples and presets.
+* `data_lt2/stream`: Contains all streamed music and sound effects.
+* `data_lt2/txt`: Diverse texts seen in game.
