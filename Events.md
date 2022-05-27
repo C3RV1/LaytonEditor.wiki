@@ -14,3 +14,5 @@ A menu will also be opened at the top with the following options:
 * Save changes DCC: Save the changes parsing the code as [Event DCC](https://github.com/thatrandomstranger/LaytonEditor/wiki/Editing-Events-(DCC)).
 * Save changes EventScript: Save the changes parsing the code as [EventScript](https://github.com/thatrandomstranger/LaytonEditor/wiki/EventScript).
 * Edit Visually: Open the [Visual Event Editor](https://github.com/thatrandomstranger/LaytonEditor/wiki/Visual-Event-Editor).
+
+Note: For people not familiar with coding it is far easier to code in [EventScript](https://github.com/thatrandomstranger/LaytonEditor/wiki/EventScript), although it can only be imported into the game, not exported from the game.
