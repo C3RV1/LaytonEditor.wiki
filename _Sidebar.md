@@ -1,6 +1,7 @@
 # Overview
 
 * [Getting Started](https://github.com/thatrandomstranger/LaytonEditor/wiki/Getting-Started)
+  * [Filesystem](https://github.com/thatrandomstranger/LaytonEditor/wiki/Getting-Started#filesystem)
 * [DCC Format](https://github.com/thatrandomstranger/LaytonEditor/wiki/DCC-Syntax)
 * [Code hacks using the Patcher](https://github.com/thatrandomstranger/LaytonEditor/wiki/Code-hacks-using-the-Patcher)
 
