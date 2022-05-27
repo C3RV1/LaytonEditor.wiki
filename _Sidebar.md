@@ -13,7 +13,11 @@
   * [Visual Event Editor](https://github.com/thatrandomstranger/LaytonEditor/wiki/Visual-Event-Editor)
   * [EventScript](https://github.com/thatrandomstranger/LaytonEditor/wiki/EventScript)
   * [Editing Events (DCC)](https://github.com/thatrandomstranger/LaytonEditor/wiki/Editing-Events-(DCC))
-
-# Puzzles
-
-* [Editing Puzzles (DCC)](https://github.com/thatrandomstranger/LaytonEditor/wiki/Editing-Puzzles-(DCC))
+* Puzzles
+  * [Editing Puzzles (DCC)](https://github.com/thatrandomstranger/LaytonEditor/wiki/Editing-Puzzles-(DCC))
+* Places
+* Sound
+  * Streamed Audio (SADL)
+  * Sequenced Audio (SMDL)
+  * Sound banks (SWDL)
+* Text
