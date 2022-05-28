@@ -24,5 +24,16 @@ For example:
 
 Note: To see animation id's use the sprite editor selecting the sprite `data_lt2/ani/eventchr/chr<character_id>.arc`. You can find a list of characters and their corresponding ids at the [Event Character IDs Appendix](https://github.com/thatrandomstranger/LaytonEditor/wiki/Editing-Events-(DCC)#event-characters-appendix).
 
+## Example Setup Section
+
+```
+-- setup --
+set "top image" 0
+set "bottom image" 1
+character Layton with id 1 slot 0 animation 1 isn't visible
+character Luke with id 2 slot 2 animation 1 isn't visible
+character Schrader with id 3 slot 0 animation 1 isn't visible
+```
+
 # Script section
 **Wiki in progress**
