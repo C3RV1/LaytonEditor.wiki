@@ -36,4 +36,25 @@ character Schrader with id 3 slot 0 animation 1 isn't visible
 ```
 
 # Script section
-**Wiki in progress**
+
+## Fading the screen
+
+To fade the screen use the `fade` command. Its syntax is `fade [in or out] [top, bottom/btm or both]`.
+
+For example:  
+`fade in top` would fade in the top screen.
+
+You can also specify how long the fade should last by writing the command as `fade [in or out] [top, bottom(btm) or both] in VALUE [frames or seconds]`.
+
+For example:  
+`fade out both in 10 frames` would fade out both screens in 10 frames.  
+`fade in btm in 6 seconds` would fade in the bottom screen in 6 seconds.
+
+Note: 60 frames = 1 second.
+
+## Loading a background
+
+To load a background on a screen use the `load` command. Its syntax is `load [top or bottom/btm] PATH_BG`. The path is relative to `data_lt2/bg`. It is recommended for paths to end in `.bgx` rather than `.arc` (they will correspond to the `.arc` file anyway). If a `?` sign is present on the path, it will be replaced with the current rom language. For example, `ebg/?/ebg_29.bgx` will correspond to `ebg/en/ebg_29.bgx`. This way you can create scripts compatible with multiple languages.
+
+For example:  
+`load bottom ebg/ebg_1.bgx` would load `data_lt2/bg/ebg/ebg_1.arc` to the bottom screen.
