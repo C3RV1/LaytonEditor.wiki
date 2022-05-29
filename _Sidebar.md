@@ -26,3 +26,4 @@
   * Sequenced Audio (SMDL)
   * Sound banks (SWDL)
 * Text
+* GDS Scripts (logo, movie subtitles...)
