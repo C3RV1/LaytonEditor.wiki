@@ -1,5 +1,11 @@
 Welcome to LaytonEditor wiki!
 
+## Downloading from releases (executable)
+
+To download LaytonEditor, head to the [Releases](https://github.com/thatrandomstranger/LaytonEditor/releases) page and download the latest executable from the latest release. It might not be fully up to date with the master branch, but it is surely the most stable.
+
+## Downloading from the master branch (python)
+
 **Note: LaytonEditor requires Python3 (tested under 3.9, might not work on 3.10 due to wxpython [#2024](https://github.com/wxWidgets/Phoenix/issues/2024)).**
 
 To install LaytonEditor, just clone the repository and install the required dependencies from the `requirements.txt` file. Then, to start the editor, run `laytonEditor.py` using python.
