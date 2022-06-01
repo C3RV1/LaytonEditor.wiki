@@ -1,10 +1,12 @@
-## Opening a Sprite on the editor
-
 A sprite consists of these:
 * Images
 * Animations
   * Frames (index, duration, image index)
 * Variables
+
+Note: An image too big can crush the game. Try to keep them contained within the screen.
+
+## Opening a Sprite on the editor
 
 All the sprites used in the game are located under `data_lt2/ani` and end in `.arc` or `.arj`. When selecting a sprite on the filesystem, a page will open next to the filesystem showing the different images contained in the sprite, with a slider to select the image to see. On the top bar a menu named `Sprite` will appear, with just one option: `Edit Sprite`.
 
