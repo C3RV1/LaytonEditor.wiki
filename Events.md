@@ -1,3 +1,8 @@
+An event is composed of the following:
+- A top and bottom image id.
+- Up to 8 characters (character id, slot, animation and whether it is visible).
+- Commands which play in sequence
+
 ## Opening an Event on the editor
 
 Each event is identified with an id consisting of 5 numbers (ex: `10030`).
