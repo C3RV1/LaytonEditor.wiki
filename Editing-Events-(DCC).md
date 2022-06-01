@@ -23,7 +23,7 @@ This group has the following named data:
 Each character has the following named data:
 | Name | Type | Description
 | :- | :-: | -:
-| char | int | The id of the character
+| char | int | The id of the character (0 for none)
 | pos | int | The slot it occupies when the event starts
 | shown | bool | Whether the character is shown when the event starts
 | anim | int | The index of the animation when the event starts
