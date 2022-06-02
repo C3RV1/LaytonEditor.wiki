@@ -6,7 +6,7 @@ pzd: [
     # This group holds all the data about the puzzle
 ]
 
-pzs: [
+script: [
     # This group holds all the code for the puzzle
 ]
 ```
@@ -67,13 +67,13 @@ pzd: [
 ]
 ```
 
-## PZS (Puzzle Script)
+## Script (Puzzle Script)
 
 This group hold the commands for the gds script. If the command is not recognized or there is no parser for the type of puzzle, the gds call will have the name `gds_<command hex>`, like `gds_0x60`.
 
 Example:
 ```
-pzs: [
+script: [
     gds_0x60()
     gds_0x55(80, 32)
     gds_0x55(48, 64)
@@ -91,14 +91,14 @@ pzs: [
 
 Examples:
 ```
-pzs: [
+script: [
     load_input_bg("?/q11_input.bgx")
     set_input_type(0, 40, 20, 2)
     set_answer(0, "64")
 ]
 ```
 ```
-pzs: [
+script: [
     load_input_bg("drawinput2.bgx")
     set_input_type(0, 80, 20, 2)
     set_answer(0, "04")
@@ -113,7 +113,7 @@ pzs: [
 
 Example: 
 ```
-pzs: [
+script: [
     add_button(8, 21, "freebutton_m.spr", 0, 0)
     add_button(64, 21, "freebutton_m.spr", 0, 0)
     add_button(127, 21, "freebutton_m.spr", 0, 0)
@@ -140,7 +140,7 @@ Notes:
 
 Example:
 ```
-pzs: [
+script: [
     start_positions_maybe()
     create_slot(80, 32)
     create_slot(48, 64)
@@ -217,7 +217,7 @@ Remember, it's not 5-6-4!"
     hint2: "[REDACTED]"
     hint3: "[REDACTED]"
 ]
-pzs: [
+script: [
     load_input_bg("drawinput3.bgx")
     set_input_type(0, 0, 0, 3)
     set_answer(0, "123")
