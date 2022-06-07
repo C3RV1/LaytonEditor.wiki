@@ -23,7 +23,7 @@ This group has the following named data:
 | tutorial_id | int |
 | reward_id | int
 | bg_btm_id | int | The id for the bottom background
-| bg_top_id | int | The id for the top background
+| bg_location_id | int | The id for the top background (location)
 | judge_char | int | The character which appears after the puzzle is submitted (1 or 0)
 | flag_bit2 | bool
 | flag_bit5 | bool
