@@ -47,7 +47,7 @@ pzd: [
     tutorial_id: 2
     reward_id: 255
     bg_btm_id: 1
-    bg_top_id: 1
+    bg_location_id: 1
     judge_char: 0
     flag_bit2: true
     flag_bit5: true
@@ -184,7 +184,7 @@ pzd: [
     tutorial_id: 1
     reward_id: 255
     bg_btm_id: 9
-    bg_top_id: 2
+    bg_location_id: 2
     judge_char: 0
     flag_bit2: true
     flag_bit5: true
