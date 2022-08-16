@@ -81,6 +81,37 @@ script: [
 ]
 ```
 
+### Puzzle Type: Area
+
+| Command | Parameters | Description
+| :- | :--: | -:
+| init_board | corner_x: int, corner_y: int, tile_count_x: int, tile_count_y: int, tile_width: int, tile_height: int, color_r: int, color_g: int, color_b: int, color_a: int | Initialize the board, starting at position `(corner_x, corner_y)` with `tile_count_x` tiles in x axis and `tile_count_y` tiles in y axis and each tile being `(tile_width, tile_height)` in size. The color of each tile when selected is the rgb value specified with the last 3 parameters.
+| remove_tiles | tile_x: int, tile_y: int, tile_w: int, tile_h: int | Remove all tiles within the square with tile position `(tile_x, tile_y)` and tile size `(tile_w, tile_h)`.
+| set_solution | tile_x: int, tile_y: int, tile_w: int, tile_h: int | Add all tiles within the square with tile position `(tile_x, tile_y)` and tile size `(tile_w, tile_h)` to the solution.
+
+### Puzzle Type: On Off
+
+| Command | Parameters | Description
+| :- | :--: | -:
+| create_option | x: int, y: int, path: string, solution_set: int, unk5: int | Create an option at `(x, y)` with sprite at path `data_lt2/ani/nazo/onoff/<path>`. Solution_set works as a bool, if it equals 1 then it should be set in the solution. Unk5 is usually 0.
+
+### Puzzle Type: Slide
+
+| Command | Parameters | Description
+| :- | :--: | -:
+| setup_table | x: int, y: int, tile_count_x: int, tile_count_y: int, tile_width: int, tile_height: int
+| add_occlusion | x: int, y: int, tile_w: int, tile_h: int
+| set_solution | tile_id: int, x: int, y: int
+| set_tilemap | path: string
+| add_tile | unk0: int, anim: string, anim2: str, tile_x: int, tile_y: int
+| add_tile_collider | tile_x: int, tile_y: int, tile_w: int, tile_h: int
+
+### Puzzle Type: Sort
+
+| Command | Parameters | Description
+| :- | :--: | -:
+| create_tile | x: int, y: int, path: str, initial_anim: int, solution: int
+
 ### Puzzle Type: Input
 
 | Command | Parameters | Description
@@ -89,19 +120,12 @@ script: [
 | set_input_type | unk0: int, unk1: int, unk2: int, type of input: int | Set the type of answer
 | set_answer | answer_number: int (0), answer: string | Set the answer for the puzzle
 
-Examples:
+Example:
 ```
 script: [
     load_input_bg("?/q11_input.bgx")
     set_input_type(0, 40, 20, 2)
     set_answer(0, "64")
-]
-```
-```
-script: [
-    load_input_bg("drawinput2.bgx")
-    set_input_type(0, 80, 20, 2)
-    set_answer(0, "04")
 ]
 ```
 

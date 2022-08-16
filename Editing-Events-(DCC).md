@@ -112,7 +112,8 @@ This group holds the commands for the event gds script. If the command is not re
 | set_voice | voice_id: int | Sets the id of the next voice line that has to be played with the next dialogue.
 | sfx_sad | sfx_id: int | Play the sad sound effect with the specified id.
 | bg_music | music_id: int, volume: float, unk0: int | Play the specified music at the specified volume (between 0.0 and 1.0). Unk0 can be left at 0. The path for the music will be `data_lt2/sound/BG_<id>.SWD`.
-| bg_shake | | Shake the bottom background
+| bg_shake | unk0: int, screen: int | Shake the background at screen (0 = btm, 1 = top).
+| reveal_mystery | mystery_id: int | Show myserty with id `mystery_id`. Maybe progresses it too?
 | sfx_sed | sfx_id: int | Play the sed sound effect with the specified id. Currently not playable by the previewer.
 | bgm_fade_out | unk0: float, unk1: int | Fade the bg music out.
 | bgm_fade_in | unk0: float, unk2: int | Fade the bg music in.
