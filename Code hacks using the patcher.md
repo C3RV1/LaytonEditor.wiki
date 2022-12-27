@@ -11,7 +11,7 @@ You will also need a reverse engineering tool to find the right adresses to put 
 
 ## Using the patcher
 Currently, there isn't a tool yet to run the patcher, but you can quickly make a build script like so:
-```
+```python
 from utility.asmpatcher import patch_arm9
 from formats.filesystem import NintendoDSRom
 
@@ -30,7 +30,7 @@ Types of hooks:
 - HOOK: Makes sure the original instruction still gets run, and saves the registers before executing your function as to not disturb the original code. Make sure only to use this on instructions without a relative address in them, as those instructions will fail when hooked.
 - OV....: Same as above, but allows you to specify the overlay if your not hooking from the arm9 binary.
 Example of a hook:
-```
+```c
 OVHOOK(2, 0x02068ca4) {
     puts("Hello, World!\n");
 }

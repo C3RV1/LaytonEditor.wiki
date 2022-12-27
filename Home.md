@@ -8,11 +8,14 @@ Note: Some antiviruses might flag the executable as a virus. That's because it i
 
 ## Downloading from the master branch (python)
 
-**Note: LaytonEditor requires Python3 (tested under 3.9, might not work on 3.10 due to wxpython [#2024](https://github.com/wxWidgets/Phoenix/issues/2024)).**
+**Note: LaytonEditor requires Python3 (developed under 3.9).**
 
-To install LaytonEditor, just clone the repository and install the required dependencies from the `requirements.txt` file. Then, to start the editor, run `laytonEditor.py` using python.
+To install LaytonEditor, just clone the repository and install the required dependencies from the `requirements.txt` file using `pip install -r requirements.txt`. Then, to start the editor, run `laytonEditor.py` using python.
 
 ## Building to an executable (using pyinstaller)
 
 To build and executable install `pyinstaller` using `pip`. Then run this command at the root directory:  
-`pyinstaller .\laytonEditor.py --windowed --onefile --add-data "data_permanent;data_permanent"`
+
+```bash
+pyinstaller .\laytonEditor.py --windowed --onefile --add-data "data_permanent;data_permanent"
+```

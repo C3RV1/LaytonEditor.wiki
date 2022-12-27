@@ -1,23 +1,37 @@
-An event is composed of the following:
+An event is a sequence in which characters talk to each other, and are the main way to show story in a Layton2 game.
+
+Each event is represented with an id consiting of 5 numbers (ex. 10030). It also has the following information:
 - A top and bottom image id.
-- Up to 8 characters (character id, slot, animation and whether it is visible).
-- Commands which play in sequence
+- Up to 8 characters (character id, slot, animation, visibility).
+- Commands which play in sequence.
 
 ## Opening an Event on the editor
 
-Each event is identified with an id consisting of 5 numbers (ex: `10030`).
+When unfolding the event category, a list of the event groups will be presented. Each event group groups the events according to the first to digits of its id, as to not clutter the editor.
 
-All the events used in the game are located under `data_lt2/event` inside one the plz containers. Each container has a dedicated range of events. For example, container `ev_d10.plz` contains all events with id `10xxx`. Inside the container the events are named `eXX_XXX.gds` (ex: event `10030` is named `e10_030.gds`).
+![[images/event-top-list.png]]
 
-![event](https://user-images.githubusercontent.com/29832564/170683967-10d869fb-da2a-46ec-b3b1-b27ae487c5e1.png)
+When opening an event group, all of its child events will be listed.
 
-After opening an event by clicking on it, the previewer will start playback of the event, similar to what it would look in game (it's not 100% accurate). At the right of the filesystem a text editor will open showing the code of the event in DCC format (see [Editing Events (DCC)](https://github.com/thatrandomstranger/LaytonEditor/wiki/Editing-Events-(DCC))). The DCC code can be generated from the rom and can also be saved to the rom.
+![[images/event-unfolded-list.png]]
 
-A menu will also be opened at the top with the following options:
-* Apply changes DCC: Apply the changes to the previewer parsing the code as [Event DCC](https://github.com/thatrandomstranger/LaytonEditor/wiki/Editing-Events-(DCC)) (without saving).
-* Apply changes EventScript: Apply the changes to the previewer parsing the code as [EventScript](https://github.com/thatrandomstranger/LaytonEditor/wiki/EventScript) (without saving).
-* Save changes DCC: Save the changes parsing the code as [Event DCC](https://github.com/thatrandomstranger/LaytonEditor/wiki/Editing-Events-(DCC)).
-* Save changes EventScript: Save the changes parsing the code as [EventScript](https://github.com/thatrandomstranger/LaytonEditor/wiki/EventScript).
-* Edit Visually: Open the [Visual Event Editor](https://github.com/thatrandomstranger/LaytonEditor/wiki/Visual-Event-Editor).
+When clicking on an event, the previewer will start playing that event and the right panel of the editor will allow modifying the information contained on that event.
 
-Note: For people not familiar with coding it is far easier to code in [EventScript](https://github.com/thatrandomstranger/LaytonEditor/wiki/EventScript), although it can only be imported into the game, not exported from the game.
+![[images/event-open.png]]
+
+The right panel has two tabs when editing an editor: a **Properties** tab and a **Script** tab. The **Properties** tab allows editing the top image, the bottom image and the characters present on the event.
+
+Using the two inputs at the top you can alter the backgrounds for the event. Using the table on the bottom, you can change the ID of the characters present, the position at which the characters start (a slot from 0 to 5), whether the characters are shown when the event starts, and the index of the animations that they should play. You can add of remove characters using the buttons on the bottom.
+
+To edit how the event plays out, you must modify the information on the **Script** tab. When opening that tab, you'll be able to see the current script for the event.
+
+![[images/event-script.png]]
+
+This scripts can either be written in [[Editing Events (DCC)|DCC syntax]] or [[EventScript]]. For users unexperienced with coding, EventScript is preferred as it's a lot more smiliar to written english. The downside is that it can only be imported into the game; already existing events cannot be exported to EventScript.
+
+After editing the properties or the script of the event, you can preview the changes using either the `Preview DCC` event or `Preview EventScript` button. That depends on whether you've written the script using EventScript or DCC syntax.
+
+If you're happy with the modifications you've made, press the corresponding save button.
+
+**Note: if you've only modified the properties of the event, you should use the DCC buttons.**
+

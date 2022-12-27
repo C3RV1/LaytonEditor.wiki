@@ -1,0 +1,1 @@
+For now, even thought the LaytonEditor can read the fonts, they cannot be imported nor extracted from the game. This feature will come on a later release.

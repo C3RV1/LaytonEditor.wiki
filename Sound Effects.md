@@ -1,0 +1,1 @@
+The format of Sound Effects is still unknown and therefore the LaytonEditor can't process them for now.
