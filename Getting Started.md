@@ -26,4 +26,13 @@ The categories are the following:
 - [[Sound Banks]]
 - [[Sound Effects]]
 - [[Texts]]
-- [[Scripts]]
+- [[GDS Scripts|Scripts]]
+
+The `Settings` menu at the top gives you the option to change the current theme of the editor.
+
+![[images/settings-tab.png]]
+
+![[images/white-theme-eww.png]]
+
+The wiki will use the dark theme for all examples as it is the default for the LaytonEditor.
+
