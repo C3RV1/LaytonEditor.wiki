@@ -2,7 +2,7 @@
 
 After clicking on a puzzle on the editor, the event previewer will start playing the puzzle and the right panel will show two tabs: the properties tab and the script tab.
 
-![[images/puzzle-open.png]]
+[[images/puzzle-open.png]]
 
 If the puzzle type is not yet supported, an OK and NO buttons will appear where the Submit button should be in the previewer. Clicking the OK button will simulate a correct answer and clicking the NO button will simulate an incorrect answer.
 
