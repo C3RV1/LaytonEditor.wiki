@@ -4,7 +4,7 @@ Sequenced Audio files are the equivalent as MIDI files. They contain different t
 
 After opening a Sequenced Audio file, you'll see the audio previewer in the LaytonEditorPreviewer.
 
-![[images/sequenced-audio-open.png]]
+[[images/sequenced-audio-open.png]]
 
 The previewer might take a second or two to load as its dynamically generating a soundfont for the file.
 
@@ -12,7 +12,7 @@ Playback can be toggled by clicking the headphones on the previewer.
 
 Right clicking the file on the editor will give three options: exporting and importing from MIDI and exporting the instruments as a SoundFont2 file (.sf2). Any of these options will open a file dialog for performing the action.
 
-![[images/sequenced-audio-context-menu.png]]
+[[images/sequenced-audio-context-menu.png]]
 
 ## Note of looping
 
