@@ -2,4 +2,4 @@ Text files can be found throughout the ROM. They contain plain text used for dia
 
 After opening a text file on the editor, you'll see a text field and a save button on the right panel. Use this editor as you'd use any other plain text editor, and save your changes afterwards.
 
-![[images/text-open.png]]
+[[images/text-open.png]]
