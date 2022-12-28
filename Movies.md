@@ -4,11 +4,11 @@ A movie is an animated sequence used in the Layton2 game for a cutscene. They co
 
 To see a movie on the editor, right click the item and choose `View`. The other options allow for exporting or importing the audio from or to a WAV. These last two options will open a file dialog when clicked. They work exactly the same as [[Streamed Audio]].
 
-![[images/movie-context-menu.png]]
+[[images/movie-context-menu.png]]
 
 Viewing the movie will open another smaller window playing the movie and, in the previewer, the movie audio will start playing.
 
-![[images/movie-view.png]]
+[[images/movie-view.png]]
 
 
 
