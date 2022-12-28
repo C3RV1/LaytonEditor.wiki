@@ -27,7 +27,7 @@ To edit how the event plays out, you must modify the information on the **Script
 
 [[images/event-script.png]]
 
-This scripts can either be written in [[Editing Events (DCC)|DCC syntax]] or [[EventScript]]. For users unexperienced with coding, EventScript is preferred as it's a lot more smiliar to written english. The downside is that it can only be imported into the game; already existing events cannot be exported to EventScript.
+This scripts can either be written in [[DCC syntax|Editing Events (DCC)]] or [[EventScript]]. For users unexperienced with coding, EventScript is preferred as it's a lot more smiliar to written english. The downside is that it can only be imported into the game; already existing events cannot be exported to EventScript.
 
 After editing the properties or the script of the event, you can preview the changes using either the `Preview DCC` event or `Preview EventScript` button. That depends on whether you've written the script using EventScript or DCC syntax.
 
