@@ -13,21 +13,21 @@ Each place can have a variety of versions depending on the progression of the pl
 
 Anyway, you can find all place's versions by unfolding it.
 
-![[images/place-list.png]]
+[[images/place-list.png]]
 
 When clicking on a version, the previewer will show the place with all objects and sprites.
 
-![[images/place-open.png]]
+[[images/place-open.png]]
 
 The previewer also has an overlay, which shows the objects as green rectangles, the comment zones as blue rectangles, and the hintcoins as yellow rectangles. This overlay can be turned on or off using the button at the top left corner.
 
-![[images/place-overlay-disable.png]]
+[[images/place-overlay-disable.png]]
 
 Disabling the overlay shows how the place would show in game.
 
 On the editor, you'll find 6 tabs for all the place's data, together with *Preview* and *Save* buttons.
 
-![[images/place-properties.png]]
+[[images/place-properties.png]]
 
 On the properties tab you'll find:
 - The index of the place.
@@ -36,15 +36,15 @@ On the properties tab you'll find:
 - The map image index for the top image. Corresponds to the background `map/map<id>`.
 - The background music index, although it's still unkown how this field fully operates.
 
-![[images/place-hintcoins.png]]
+[[images/place-hintcoins.png]]
 
 On the hintcoin tab, you'll see 4 values for each hintcoin, a position and a size.
 
-![[images/place-sprites.png]]
+[[images/place-sprites.png]]
 
 On the sprites tab, you'll see two values for the position of the sprite and one for the name of the filename. If you ignore the extension, which always has to be `.spr`, the sprite corresponds to `bgani/<filename>`. It will play its `gfx` animation.
 
-![[images/place-objects.png]]
+[[images/place-objects.png]]
 
 On the objects tab, there are first 4 values for position and size. This size has nothing to do with the size of the sprite, but rather is the area the player can press to interact with the object.
 
@@ -52,13 +52,13 @@ The next value is a Character Index, which determines which sprites is used for 
 
 After that we have an Event Index, which is the event to start when interacting with the object, and after that we have an unknown field, the purpose of which we still don't know.
 
-![[images/place-comments.png]]
+[[images/place-comments.png]]
 
 On the comments tab, there are first 4 values for position and size. Afterwards, there is the character index of the character which says the comment (0 - Layton, 1 - Luke).
 
 Then, there is the index of the comment text, which corresponds to the text `place/en/tobj.plz/tobj<id>`.
 
-![[images/place-exits.png]]
+[[images/place-exits.png]]
 
 On the exits, first we have 4 values representing the position and size of the exit. Then we have an image index, corresponding to the sprite `map/exit_<id>`.
 
