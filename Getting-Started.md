@@ -26,7 +26,7 @@ The categories are the following:
 - [[Sound Banks]]
 - [[Sound Effects]]
 - [[Texts]]
-- [[GDS Scripts|Scripts]]
+- [[GDS Scripts]]
 
 The `Settings` menu at the top gives you the option to change the current theme of the editor.
 
