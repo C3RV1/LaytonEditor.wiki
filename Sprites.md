@@ -95,7 +95,7 @@ By double clicking any value on the table, you can modify it (a part from the `c
 - `pos` to represent the position of the image as Value0 and Value1 in pixels.
 - `drawoff` to represent the offset the image should be drawn from its position set by code.
 
-Not all image possibilites are known and we don't quite know how they work. For now, we recommend sticking to modifying the variables.
+Not all variable possibilites are known and we don't quite know how they work. For now, we recommend sticking to modifying the variables.
 
 The child image is always located under the `sub` folder, and should end in the `.ani` extension.
 
