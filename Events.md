@@ -17,21 +17,40 @@ When opening an event group, all of its child events will be listed.
 
 When clicking on an event, the previewer will start playing that event and the right panel of the editor will allow modifying the information contained on that event.
 
-[[images/event-open.png]]
+Upon opening an event, you'll find two tabs:
+- Properties (event name, initial images for the top and bottom screen, the sound profile that should play, the characters in the event...)
+- Visual Script (all the steps to reproduce the event)
 
-The right panel has two tabs when editing an editor: a **Properties** tab and a **Script** tab. The **Properties** tab allows editing the top image, the bottom image and the characters present on the event.
+There are also two buttons for adding and removing characters on the properties tab and Preview and Save buttons at the bottom, which let you play the event in the previewer.
 
-Using the two inputs at the top you can alter the backgrounds for the event. Using the table on the bottom, you can change the ID of the characters present, the position at which the characters start (a slot from 0 to 5), whether the characters are shown when the event starts, and the index of the animations that they should play. You can add of remove characters using the buttons on the bottom.
+![[images/Pasted image 20230618123210.png]]
 
-To edit how the event plays out, you must modify the information on the **Script** tab. When opening that tab, you'll be able to see the current script for the event.
+From the list below the event properties, you can modify the characters that appear in the event as well as their state when the event starts. Each character has:
+- An ID, which determines which character will be used. These can be selected from a list of characters. The names of the characters can be changed by using the `Character ID to Name Table` in the `Settings` menu.
+- A position on the screen.
+- Whether it is shown or not when the event starts.
+- Its initial animation, as a number. You can look these up in the characters sprite. (In the future, the animation names will show here too.)
 
-[[images/event-script.png]]
+## Visual Script
 
-This scripts can either be written in [[Editing Events (DCC)|DCC syntax]] or [[EventScript]]. For users unexperienced with coding, EventScript is preferred as it's a lot more smiliar to written english. The downside is that it can only be imported into the game; already existing events cannot be exported to EventScript.
+The script consists on a list of steps the game will follow to play the event.
 
-After editing the properties or the script of the event, you can preview the changes using either the `Preview DCC` event or `Preview EventScript` button. That depends on whether you've written the script using EventScript or DCC syntax.
+![[images/Pasted image 20230618123718.png]]
 
-If you're happy with the modifications you've made, press the corresponding save button.
+When clicking on any of the elements on the list, a panel will open at the right from which you'll be able to modify that step.
 
-**Note: if you've only modified the properties of the event, you should use the DCC buttons.**
+![[images/Pasted image 20230618123805.png]]
 
+Steps can be dragged to be rearranged.
+
+By right-clicking on the script list, it is possible to delete any step, clear all steps, or to add one.
+
+![[images/Pasted image 20230618124024.png]]
+
+By activating the `Advanced Mode` on the `Settings` menu, you'll be able to modify even steps which are not recognized by the program, and to add steps which are not currently supported as `Unknown` steps (last in the list). These are modified as [[DCC Syntax|DCC functions]]. As these are not yet supported by the editor, using them might break the game.
+
+![[images/Pasted image 20230618124213.png]]
+
+An example of editing one of these steps:
+
+![[images/Pasted image 20230618124440.png]]
