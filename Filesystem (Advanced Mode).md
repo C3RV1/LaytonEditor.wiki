@@ -1,4 +1,4 @@
-The filesystem category can be used to access the files on the ROM. This category does not enable editing of any files. Instead, it is used to import and export raw files as binary data, without any type of parsing.
+The filesystem category can be used to access the files on the ROM, and for it to show up the `Advanced Mode` must be activate. This category does not enable editing of any files. Instead, it is used to import and export raw files as binary data, without any type of parsing.
 
 **Note: if you aren't completely sure about what you're doing, we recommend using the other categories instead of the Filesystem category.**
 

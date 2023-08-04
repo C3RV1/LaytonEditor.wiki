@@ -3,15 +3,15 @@
 * [[Getting Started]]
 * [[DCC Syntax]]
 * [[Code hacks using the patcher]]
+* [[Settings]]
 
 # Categories
 
-- [[Filesystem]]
+- [[Filesystem (Advanced Mode)]]
 - [[Sprites]]
 - [[Backgrounds]]
 - [[Events]]
-	- [[EventScript]]
-	- [[Editing Events (DCC)]]
+	- [[Visual Script Editing|Events#Visual Script]]
 	- [[Characters Appendix|Editing Events (DCC)#Event Characters Appendix]]
 	- [[BG Music IDs Appendix|Editing Events (DCC)#BG Music IDs Appendix]]
 	- [[Slots Appendix|Editing Events (DCC)#Event Slots Appendix]]
