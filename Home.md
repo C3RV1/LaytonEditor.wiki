@@ -10,12 +10,12 @@ Note: Some antiviruses might flag the executable as a virus. That's because it i
 
 **Note: LaytonEditor requires Python3 (developed under 3.9).**
 
-To install LaytonEditor, just clone the repository and install the required dependencies from the `requirements.txt` file using `pip install -r requirements.txt`. Then, to start the editor, run `laytonEditor.py` using python.
+To install LaytonEditor, just clone the repository and install the required dependencies from the `requirements.txt` file using `pip install -r requirements.txt`. Run `python setup.py build_ext --inplace` to build the cython extensions needed for audio compression. Then, to start the editor, run `python laytonEditor.py`.
 
 ## Building to an executable (using pyinstaller)
 
-To build and executable install `pyinstaller` using `pip`. Then run this command at the root directory:  
+First, follow the instructions above to install the requirements and build the cython extensions needed. To build and executable install `pyinstaller` using `pip`. Then run this command at the root directory:
 
 ```bash
-pyinstaller .\laytonEditor.py --windowed --onefile --add-data "data_permanent;data_permanent"
+pyinstaller .\laytonEditor.py --windowed --onefile --add-data "data_permanent;data_permanent" --additional-hooks-dir=.
 ```
