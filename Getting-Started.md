@@ -13,7 +13,7 @@ After opening the ROM, the editor will contain a tree-like structure on the left
 Each element on this tree structure is a category of data present in the rom. If the opened ROM is not a Layton2 rom, some of these categories will be missing, as they are specific to Layton2.
 
 The categories are the following:
-- [[Filesystem]]
+- [[Filesystem (Advanced Mode)]]
 - [[Sprites]]
 - [[Backgrounds]]
 - [[Events]]
@@ -28,9 +28,7 @@ The categories are the following:
 - [[Texts]]
 - [[GDS Scripts]]
 
-The `Settings` menu at the top gives you the option to change the current theme of the editor.
-
-[[images/settings-tab.png]]
+The `Settings` menu at the top gives you the option to change the current theme of the editor. Take a look at [[Settings]] for more information on all other actions on this menu.
 
 [[images/white-theme-eww.png]]
 
