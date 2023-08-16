@@ -2,4 +2,4 @@ GDS Scripts are scripts very similar to those used for events and puzzles. These
 
 When opening a script, as a list of steps, and a save button underneath.
 
-The script follows the exact syntax and commands used for [[Events#Visual Script|the Visual Script Event editor]]. After modifying the script, save it using the button at the bottom. These scripts cannot yet be previewed.
+The script follows the exact syntax and commands used for [[the Visual Script Event editor|Events#Visual Script]]. After modifying the script, save it using the button at the bottom. These scripts cannot yet be previewed.
