@@ -25,6 +25,6 @@
 	- [[Streamed Audio]]
 	- [[Sequenced Audio]]
 	- [[Sound Effects]]
-	- [[Sound banks]]
+	- [[Sound Banks]]
 - [[Texts]]
 - [[GDS Scripts (logo, movie subtitles...)|GDS Scripts]]
