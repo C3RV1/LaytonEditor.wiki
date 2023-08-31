@@ -7,7 +7,7 @@ Each event is represented with an id consiting of 5 numbers (ex. 10030). It also
 
 ## Opening an Event on the editor
 
-When unfolding the event category, a list of the event groups will be presented. Each event group groups the events according to the first to digits of its id, as to not clutter the editor.
+When unfolding the event category, a list of the event groups will be presented. Each event group groups the events according to the first two digits of its id, as to not clutter the editor.
 
 [[images/event-top-list.png]]
 
